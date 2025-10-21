@@ -1,0 +1,67 @@
+h1{
+    background-color: black;
+    color: red;
+}
+
+h2 {
+    background-color: red;
+    color: white;
+}
+
+.Email {
+    background-color: red;
+    color: white;
+}
+.maiz {
+    background-color:yellow;
+}
+
+.Phone {
+    background-color: green;
+    color: white;
+}
+.num {
+    background-color:aqua;
+}
+
+.address {
+    background-color: chocolate;
+    color: white;
+}
+.Address {
+    background-color:lightgreen ;
+}
+
+#para-01 {
+    background-color:aqua;
+}
+
+
+#intermediate {
+    background-color: darkblue;
+    color:orange;
+}
+
+#matriculation {
+    background-color: darkblue;
+    color: orange;
+}
+
+#para-02 {
+    background-color: rgb(243, 143, 143);
+}
+
+.skills {
+    background-color: aqua;
+    color: orangered;
+}
+
+.languages {
+    background-color: coral;
+    color: darkgreen;
+}
+
+.hobbies {
+    background-color: lightgreen;
+    color: darkblue;
+}
